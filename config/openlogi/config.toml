@@ -1,11 +1,11 @@
-schema_version = 9
+schema_version = 10
 
 [app_settings]
-launch_at_login = false
+launch_at_login = true
 check_for_updates = true
 auto_install_updates = false
 update_prompt_seen = true
-show_in_menu_bar = true
+show_in_menu_bar = false
 capture_mouse_events = true
 auto_download_assets = true
 asset_source = "automatic"
@@ -20,6 +20,7 @@ mouse_profile_target = "pointer"
 low_battery_notifications = true
 lock_key_notifications = true
 animate_desktop_switch = true
+theme_dark = "Catppuccin Macchiato"
 
 [devices]
 
@@ -69,6 +70,8 @@ backlight = false
 easy_switch = true
 virtual_thumbwheel = false
 pointer_scaling = false
+force_sensing = false
+disable_keys = false
 
 [keyboard]
 
@@ -89,6 +92,8 @@ backlight = false
 easy_switch = true
 virtual_thumbwheel = false
 pointer_scaling = false
+force_sensing = false
+disable_keys = false
 
 [devices."serial:2206lz52g7p8".bindings]
 Forward = "MouseForward"
@@ -96,6 +101,7 @@ Thumbwheel = "None"
 ThumbwheelScrollUp = "VolumeUp"
 ThumbwheelScrollDown = "VolumeDown"
 GestureButton = "ShowActionsRing"
+Back = "MouseBack"
 
 [devices."serial:2206lz52g7p8".bindings.MiddleClick.OpenApplication]
 path = "~/Downloads"
@@ -115,6 +121,10 @@ Left = "PrevTab"
 Right = "NextTab"
 Click = "MissionControl"
 
+[devices."serial:2206lz52g7p8".per_app_bindings."com.apple.finder"]
+Forward = "BrowserForward"
+Back = "BrowserBack"
+
 [devices."serial:2206lz52g7p8".action_ring]
 enabled = true
 haptics = true
@@ -133,7 +143,7 @@ action = "Screenshot"
 action = "Sleep"
 
 [devices."serial:2206lz52g7p8".action_ring.default.slots.Right]
-action = "Paste"
+action = "ToggleSmartShift"
 
 [devices."serial:2206lz52g7p8".action_ring.default.slots.BottomRight]
 action = "BrowserForward"
