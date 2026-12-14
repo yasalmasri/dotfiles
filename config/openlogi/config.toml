@@ -1,4 +1,5 @@
 schema_version = 10
+selected_device = "serial:2206lz52g7p8"
 
 [app_settings]
 launch_at_login = true
@@ -157,5 +158,81 @@ action = "BrowserBack"
 [devices."serial:2206lz52g7p8".action_ring.default.slots.Left]
 action = "Undo"
 
+[devices."unit:19ad9fd8".identity]
+display_name = "MX Anywhere 2"
+codename = "Wireless Mobile Mouse MX Anywhere 2"
+kind = "mouse"
+
 [devices."serial:2206lz52g7p8".action_ring.default.slots.TopLeft]
 action = "LockScreen"
+
+[devices."unit:19ad9fd8"]
+dpi = 1400
+
+[devices."unit:19ad9fd8".identity.model_info]
+entity_count = 4
+unit_id = [
+    0,
+    0,
+    0,
+    0,
+]
+model_ids = [
+    45080,
+    16483,
+    0,
+]
+extended_model_id = 0
+
+[devices."unit:19ad9fd8".identity.model_info.transports]
+usb = false
+equad = true
+btle = true
+bluetooth = false
+
+[devices."unit:19ad9fd8".identity.capabilities]
+buttons = true
+pointer = true
+lighting = false
+scroll_inversion = true
+hires_wheel = true
+thumbwheel = false
+haptic_feedback = false
+haptic_panel = false
+dpi_gestures = false
+fn_lock = false
+os_layout = false
+report_rate = false
+backlight = false
+easy_switch = false
+virtual_thumbwheel = false
+pointer_scaling = false
+force_sensing = false
+disable_keys = false
+
+[devices."unit:19ad9fd8".bindings.MiddleClick]
+Up = "PlayPause"
+Down = "ShowDesktop"
+Left = "PrevTrack"
+Right = "NextTrack"
+Click = "MissionControl"
+
+[devices."unit:19ad9fd8".links."direct:046d:b018".capabilities]
+buttons = true
+pointer = true
+lighting = false
+scroll_inversion = true
+hires_wheel = true
+thumbwheel = false
+haptic_feedback = false
+haptic_panel = false
+dpi_gestures = false
+fn_lock = false
+os_layout = false
+report_rate = false
+backlight = false
+easy_switch = false
+virtual_thumbwheel = false
+pointer_scaling = false
+force_sensing = false
+disable_keys = false
